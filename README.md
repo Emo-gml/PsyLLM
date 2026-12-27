@@ -128,11 +128,23 @@ print("PsyLLM content:", content)
 }
 ```
 
+## 🙏 Acknowledgments
+
+We sincerely thank the authors of [Psych8k](https://huggingface.co/datasets/EmoCareAI/Psych8k)
+and [CPsyCoun](https://huggingface.co/datasets/CAS-SIAT-XinHai/CPsyCoun)
+for their valuable contributions to the psychological counseling
+research community. Their datasets have provided an important
+foundation for the construction of OpenR1-Psy.
+
 ## 🧩 License
 
-For **research and educational use only.**
+Except where otherwise noted, OpenR1-Psy is licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+and is intended for **academic research and educational purposes**.
 
-Please ensure compliance with **ethical and legal standards** in mental health AI research.
+Content derived from Psych8k and CPsyCoun remains subject to
+their respective original licenses.
 
-🔥Please contact huhe@gml.ac.cn
- if you encounter any issues.
+Please ensure compliance with **ethical and legal standards**
+and respect individual privacy when conducting mental health
+AI research.
