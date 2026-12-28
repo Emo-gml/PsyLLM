@@ -120,21 +120,18 @@ print("PsyLLM content:", content)
 
 ## 📜 Citation
 ```bibtex
-@article{hu2025beyond,
-  title={Beyond Empathy: Integrating Diagnostic and Therapeutic Reasoning with Large Language Models for Mental Health Counseling},
-  author={Hu, He and Zhou, Yucheng and Si, Juzheng and Wang, Qianning and Zhang, Hengheng and Ren, Fuji and Ma, Fei and Cui, Laizhong},
-  journal={arXiv preprint arXiv:2505.15715},
-  year={2025}
+@article{hu2026beyond,
+  title={Beyond empathy: Integrating diagnostic and therapeutic reasoning with large language models for mental health counseling},
+  author={Hu, He and Si, Juzheng and Wang, Qianning and Ma, Fei and Ren, Fuji and Zhao, Sicheng and Zhou, Yucheng and Cui, Laizhong},
+  journal={IEEE Transactions on Affective Computing},
+  year={2026},
+  publisher={IEEE}
 }
 ```
 
 ## 🙏 Acknowledgments
 
-We sincerely thank the authors of [Psych8k](https://huggingface.co/datasets/EmoCareAI/Psych8k)
-and [CPsyCoun](https://huggingface.co/datasets/CAS-SIAT-XinHai/CPsyCoun)
-for their valuable contributions to the psychological counseling
-research community. Their datasets have provided an important
-foundation for the construction of OpenR1-Psy.
+We sincerely thank the authors of [Psych8k](https://huggingface.co/datasets/EmoCareAI/Psych8k), [CPsyCoun](https://huggingface.co/datasets/CAS-SIAT-XinHai/CPsyCoun), [LRF](https://github.com/drmuskangarg/Irf), [Identifying Depression](https://github.com/Inusette/Identifying-depression), and [Dreaddit](http://www.cs.columbia.edu/~eturcan/data/dreaddit.zip) for their valuable contributions to the psychological counseling and mental health research communities. These datasets have provided an important foundation for the construction of **OpenR1-Psy**.
 
 ## 🧩 License
 
